@@ -115,5 +115,9 @@ I enjoy being part of tech communities and attending events to exchange knowledg
 <hr>
 
 <div align="center">
- <img src="https://github.com/Daavid-Anaya/Daavid-Anaya/blob/output/github-snake-dark.svg" alt="Snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Daavid-Anaya/Daavid-Anaya/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Daavid-Anaya/Daavid-Anaya/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Daavid-Anaya/Daavid-Anaya/output/github-snake-dark.svg" alt="Snake animation eating David's GitHub contribution graph" />
+  </picture>
 </div>
