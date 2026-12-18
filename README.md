@@ -14,19 +14,20 @@
   </a>
 </p>
 
-<h3 align="center">Computer Science student at the Benemérita Universidad Autónoma de Puebla (BUAP).</h3>
+## 👋 About me
 
-<div align="center">
- <img src="https://komarev.com/ghpvc/?username=daavid-anaya&label=Profile%20views&color=0e75b6&style=flat" alt="daavid-anaya" />
-</div>
+💻 I'm a 24-year-old **Full Stack, Cloud & AI developer** and **Computer Science student** at the Benemérita Universidad Autónoma de Puebla (BUAP), strengthening my skills through training in programming, software development, innovation, management, and leadership.
 
- ## About me
- 
-💻 I'm a 24-year-old developer strengthening my skills through training in programming, software development, innovation, management, and leadership.
-
-🎯My main interests are backend development, cloud computing, and using AI throughout the software development process.
+🎯 My main interests are full stack development, cloud computing, and using AI throughout the software development process.
 
 ✨ I enjoy learning and building practical, innovative digital solutions that make a positive impact.
+
+### ⚡ Currently
+
+- 🛠️ Focusing on building and improving my own projects.
+- 🤝 Getting involved in tech communities.
+- 🎤 Attending tech events.
+- 🏆 Competing in hackathons.
 
 ## 🚀 **Projects:**
 
