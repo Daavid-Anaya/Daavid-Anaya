@@ -1,3 +1,19 @@
+<p align="center">
+  <img src="assets/banner.webp" width="100%" alt="David Villegas Anaya — Full Stack &amp; Cloud Engineer. ¿Hasta dónde puedo llegar hoy? // cloud · architecture · development">
+</p>
+
+<p align="center">
+  <a href="mailto:villegasanayadavid@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Write%20to%20me-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email David">
+  </a>&nbsp;
+  <a href="https://www.linkedin.com/in/david-villegas-anaya">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with David on LinkedIn">
+  </a>&nbsp;
+  <a href="https://david-anaya-portafolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-315A72?style=for-the-badge" alt="Visit David's portfolio">
+  </a>
+</p>
+
 <h3 align="center">Computer Science student at the Benemérita Universidad Autónoma de Puebla (BUAP).</h3>
 
 <div align="center">
@@ -91,20 +107,6 @@ I enjoy being part of tech communities and attending events to exchange knowledg
     </tbody>
   </table>
 </div>
-
-<h2 align="left">📫 Connect with me</h2>
-
-<p align="center">
-  <a href="mailto:villegasanayadavid@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Write%20to%20me-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email David">
-  </a>&nbsp;
-  <a href="https://www.linkedin.com/in/david-villegas-anaya">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect with David on LinkedIn">
-  </a>&nbsp;
-  <a href="https://david-anaya-portafolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-315A72?style=for-the-badge" alt="Visit David's portfolio">
-  </a>
-</p>
 
 ## 📊 GitHub Stats
 <div align="center">
