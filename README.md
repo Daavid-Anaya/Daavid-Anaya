@@ -29,9 +29,11 @@
 - 🎤 Attending tech events.
 - 🏆 Competing in hackathons.
 
-## 🚀 **Projects:**
+## 🚀 Projects
 
-- **Tepexi Digital** — An informational and cultural platform for a municipality in the Mixteca Poblana region.
+- [**Tepexi Digital**](https://github.com/Daavid-Anaya/tepexi-digital) — A tourism and cultural platform for Tepexi de Rodríguez, a municipality in the Mixteca Poblana region.
+- [**Alcancía**](https://github.com/Daavid-Anaya/alcancia) — A hackathon web app that helps self-employed workers and migrants save for retirement.
+- [**Alcancía · Landing page**](https://github.com/Daavid-Anaya/landing-page-alcancia) — The landing page for Alcancía, with scroll-driven animations.
 - **NuevaMente** *(in development)* — An intelligent system for adapting and generating educational content.
 
 ## 🤝 Community and Events
