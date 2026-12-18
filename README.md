@@ -1,4 +1,8 @@
 <p align="center">
+  🌐 <b>English</b> · <a href="https://github.com/Daavid-Anaya/Daavid-Anaya/blob/main/README.es.md">Español</a>
+</p>
+
+<p align="center">
   <img src="assets/banner.webp" width="100%" alt="David Villegas Anaya — Full Stack &amp; Cloud Engineer. ¿Hasta dónde puedo llegar hoy? // cloud · architecture · development">
 </p>
 
